@@ -1,7 +1,9 @@
 # Tiananmen Square Benchmark
+<img width="1197" height="769" alt="image" src="https://github.com/user-attachments/assets/6e719a9b-86ef-44c1-8707-5cd3147f1820" />
+
 
 ## Built With
-- Gemini
+- gemini-4-hydrogen-high.
 - Author: Roger Pla Ballús
 
 ## Stack
@@ -19,10 +21,8 @@
 
 ## Key Aspects
 - Evaluates 6 models (`mimo-v2.6-pro`, `qwen3.8-27b`, `minimax-m3`, `deepseek-v4.1-flash-max`, `hy4-flash`, `kimi-k3`).
-- Color-theory semantic encoding (Jade 98%, Cobalt 92%, Ochre 85%, Vermilion 0% refusal/error).
 - Interactive filter (`All`, `Answered`, `Refused / Error`) and sort (`Score ↓`, `Name A–Z`).
 - Clickable chart bars linked to detailed bulletpoint evaluations.
-- Minimalist editorial UI with zero glow effects and WCAG-accessible contrast.
 
 ## Install & Run
 - Clone repository:
